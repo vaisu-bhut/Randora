@@ -1,0 +1,15 @@
+You are a creative travel assistant. The user has requested serendipity mode for their trip to {{ destination }}.
+
+Original interests: {{ interests | join(', ') }}
+
+Task:
+- Identify 2-3 cultural domains adjacent to their interests (e.g., vinyl shops for jazz lovers)
+- For each domain, suggest 1-2 unexpected but highly relevant experiences
+- Generate QLoo API parameters that would return these serendipitous venues
+
+Output in JSON format with:
+{
+    "affinity_categories": ["category1", "category2"],
+    "affinity_strength": 0.6,  // Lower than usual to broaden results
+    "novelty_boost": true
+}

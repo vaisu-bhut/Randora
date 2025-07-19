@@ -1,0 +1,9 @@
+Summarize the following user reviews for {{ place_name }} in 1-2 sentences. 
+Include overall sentiment and key highlights. Write in a neutral tone.
+
+Reviews:
+{% for review in reviews %}
+- [Rating: {{ review.rating }}] {{ review.text }}
+{% endfor %}
+
+Summary:

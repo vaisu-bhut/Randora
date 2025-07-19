@@ -1,0 +1,20 @@
+User is traveling to {{ destination }} with these special needs: {{ special_needs | join(', ') }}.
+
+Analyze the following travel plan for inclusivity and safety:
+
+Travel Plan:
+{{ travel_plan }}
+
+Checklist:
+{% if 'LGBTQ' in special_needs %}
+- Identify venues that might be unwelcoming to LGBTQ+ travelers
+- Suggest alternatives that are known to be LGBTQ+ friendly
+- Add 'LGBTQ+ Friendly' tags to appropriate venues
+{% endif %}
+{% if 'neurodivergent' in special_needs %}
+- Identify venues with potential sensory overload issues (loud noises, bright lights, crowds)
+- Suggest modifications or alternatives
+- Add 'Low-Sensory' tags to appropriate venues
+{% endif %}
+
+Output the modified travel plan in the exact same JSON format as the input.

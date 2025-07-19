@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+pydantic-settings
+langchain-google-genai
+langchain-anthropic
+langchain-core
+requests
+streamlit
+jinja2
